@@ -1,0 +1,12 @@
+{
+  "ID": "B7E51DC7E9C24AFA94E5061E1E75C3E2",
+  "ActionKeyword": "gm",
+  "Name": "GemBridge Launcher",
+  "Description": "通过绝对路径启动 GemBridge 标准权限模式",
+  "Author": "deosiree",
+  "Version": "1.0.0",
+  "Language": "python",
+  "Website": "https://github.com/deosiree/Flow.Launcher.Plugin.GemBridge",
+  "IcoPath": "",
+  "ExecuteFileName": "main.py"
+}
